@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #e6e6e6; 
+    padding-bottom: 50px;
+}
+
+
+.navbar {
+    background-color: #b3b3b3; 
+    border-bottom: 2px solid #333;
+    padding: 15px 0;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #1e1e1e;
+}
+
+.search-box {
+    flex: 0 1 50%; 
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 1px solid #777;
+    border-radius: 4px;
+}
+
+.btn-login {
+    background-color: #00a2ff; 
+    color: white;
+    border: 1px solid #007cc3;
+    padding: 8px 20px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn-login:hover {
+    background-color: #008be2;
+}
+
+
+.main-container {
+    max-width: 1100px;
+    margin: 40px auto 0 auto;
+    display: flex;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+
+.col-left {
+    flex: 2; 
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+.col-right {
+    flex: 1; 
+}
+
+.tarjeta-mascota {
+    background-color: white;
+    border: 2px solid #333;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tarjeta-mascota h2 {
+    font-size: 1.6rem;
+    color: #000;
+}
+
+.pet-type {
+    font-style: italic;
+    color: #555;
+}
+
+.pet-plural {
+    font-weight: bold;
+    color: #333;
+}
+
+.pet-description {
+    line-height: 1.5;
+    color: #222;
+}
+
+
+.btn-like-pet {
+    background-color: #ffdf6d; 
+    border: 2px solid #333;
+    padding: 8px 18px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 2px 2px 0px #333;
+}
+
+.btn-like-pet:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px #333;
+}
+
+
+.info-box {
+    background-color: white;
+    border: 2px solid #333;
+    padding: 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-text {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.btn-add-definition {
+    background-color: #008000; 
+    color: white;
+    border: 2px solid #004d00;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn-add-definition:hover {
+    background-color: #006600;
+}
